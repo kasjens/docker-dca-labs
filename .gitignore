@@ -1,0 +1,31 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor files
+.idea/
+.vscode/
+*.sublime-*
+
+# Docker
+secrets/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Build artifacts
+*.tar
+*.gz
